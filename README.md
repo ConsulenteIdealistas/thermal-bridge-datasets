@@ -75,7 +75,7 @@ If you use the free teasers, please cite the Figshare records:
 
 > Consulente Idealistas (2026). *Thermal-Bridge Simulation Dataset — 5 Verified 3D Cases: Point Thermal Bridges (χ Values) (Free Teaser)*. Figshare. https://doi.org/10.6084/m9.figshare.35445196
 
-Author: Consulente Idealistas — ORCID: [0009-0008-3236-1878](https://orcid.org/0009-0008-3236-1878)
+Author: Consulente Idealistas
 
 ## Licence
 
