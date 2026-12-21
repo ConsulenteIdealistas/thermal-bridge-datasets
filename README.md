@@ -15,6 +15,10 @@ Builders need these numbers to calculate a building's heat loss honestly. Good m
 
 The data is computed with the author's own solver: a finite-volume code (a method that splits the wall into many small boxes and balances the heat flow through each box) written in Julia. The solver passed the standard test cases of ISO 10211 — the international standard that defines how thermal bridges are calculated — before any production data was made.
 
+![Cross-section temperature map around a stainless-steel anchor passing through an insulated concrete wall, showing heat leaking along the anchor](figures/3d_axi_d08_section.png)
+
+*Temperature field around a stainless anchor (d = 8 mm) through an externally insulated RC wall; χ = 2.368164×10⁻³ W/K. Simulation output (axisymmetric finite-volume, graded L1 grid, ΔT = 20 K).*
+
 ## Free samples
 
 Start here. Both teasers are free and carry the same licence as the full data (CC BY 4.0, see below).
@@ -27,12 +31,20 @@ Fifty 2D cases with ψ values, fRsi values (a number that tells you whether a su
 - Kaggle: https://www.kaggle.com/datasets/idealistasconsulente/thermal-bridge-simulation-dataset-50-case-teaser
 - Gumroad (free, $0+): https://consulenteidealistas.gumroad.com/l/thermal-bridge-2d-dataset-free-teaser
 
+![Temperature map of a ground-floor foundation junction, the most severe thermal bridge among the 50 free 2D teaser cases](figures/2d_tempfield_case-V250.png)
+
+*Temperature field of the ground-floor foundation junction, case V250 — the most severe of the 50 teaser cases; ψ = 2.52382 W/(m·K), fRsi = 0.5835. Simulation output (2D finite-volume, ΔT = 20 K).*
+
 ### 3D teaser — 5 cases
 
 Five 3D cases of a single stainless-steel anchor (λ = 17 W/(m·K), the number that says how well the material carries heat) passing through an insulated concrete wall, at anchor diameters of 4, 6, 8, 10 and 12 mm. Each case gives the χ value, and the method used for that value is marked per case. The two end diameters (4 and 12 mm) use full 3D results: a simpler 2D-like shortcut disagreed with the full 3D calculation by more than the limit set in advance, so the full 3D values are the ones published. This is stated openly in the data, not hidden.
 
 - Figshare (canonical record, DOI): https://doi.org/10.6084/m9.figshare.35445196
 - Kaggle: https://www.kaggle.com/datasets/idealistasconsulente/thermal-bridge-simulation-dataset-3d-teaser
+
+![Chart of point thermal transmittance chi against anchor diameter for five verified stainless-anchor cases](figures/chi_vs_d_en.png)
+
+*Point thermal transmittance χ vs shank diameter for a stainless anchor (5 verified cases; endpoints full 3D, middle three axisymmetric). Simulation output. Assembly: 200 mm reinforced concrete (λ 2.30) + 200 mm mineral wool (λ 0.037), external insulation; anchor embedded 50 mm; Rsi = 0.13, Rse = 0.04 m²K/W; ΔT = 20 K.*
 
 ## Full datasets
 
