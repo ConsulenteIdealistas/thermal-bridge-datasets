@@ -11,7 +11,7 @@ Two numbers describe these leaks:
 - **ψ (psi), the linear thermal transmittance** — how much heat leaks along one metre of a line-shaped bridge, such as a wall corner or a balcony edge. Unit: W/(m·K).
 - **χ (chi), the point thermal transmittance** — how much heat leaks through one single point-shaped bridge, such as one anchor. Unit: W/K.
 
-Builders need these numbers to calculate a building's heat loss honestly. Good measured values are hard to find. These datasets provide them, and each value comes with the record of how it was checked.
+Builders need these numbers to calculate a building's heat loss. Good measured values are hard to find. These datasets provide them, and each value comes with the record of how it was checked.
 
 The data is computed with the author's own solver: a finite-volume code (a method that splits the wall into many small boxes and balances the heat flow through each box) written in Julia. The solver passed the standard test cases of ISO 10211 — the international standard that defines how thermal bridges are calculated — before any production data was made.
 
@@ -37,7 +37,7 @@ Fifty 2D cases with ψ values, fRsi values (a number that tells you whether a su
 
 ### 3D teaser — 5 cases
 
-Five 3D cases of a single stainless-steel anchor (λ = 17 W/(m·K), the number that says how well the material carries heat) passing through an insulated concrete wall, at anchor diameters of 4, 6, 8, 10 and 12 mm. Each case gives the χ value, and the method used for that value is marked per case. The two end diameters (4 and 12 mm) use full 3D results: a simpler 2D-like shortcut disagreed with the full 3D calculation by more than the limit set in advance, so the full 3D values are the ones published. This is stated openly in the data, not hidden.
+Five 3D cases of a single stainless-steel anchor (λ = 17 W/(m·K), the number that says how well the material carries heat) passing through an insulated concrete wall, at anchor diameters of 4, 6, 8, 10 and 12 mm. Each case gives the χ value, and the method used for that value is marked per case. The two end diameters (4 and 12 mm) use full 3D results: a simpler 2D-like shortcut disagreed with the full 3D calculation by more than the limit set in advance, so the full 3D values are the ones published.
 
 - Figshare (canonical record, DOI): https://doi.org/10.6084/m9.figshare.35445196
 - Kaggle: https://www.kaggle.com/datasets/idealistasconsulente/thermal-bridge-simulation-dataset-3d-teaser
