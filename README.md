@@ -73,6 +73,7 @@ A full 3D dataset is in preparation. It is **not on sale yet**, and no price is 
 Short version: the checks are decided before the numbers exist, and failed checks stay in the record.
 
 - The solver first had to pass the ISO 10211 reference test cases — problems with known correct answers. Production started only after those passed.
+- The conservation identity of the finite-volume scheme — interior face fluxes cancel, so the total source equals the boundary flux — is machine-checked in Lean 4: https://github.com/ConsulenteIdealistas/Simulation-Datasets/tree/main/verification/lean
 - For each production family, the acceptance limits (the "gates") are written down **before** the judged numbers are computed. The limits are not moved afterwards to make a result pass.
 - Every shipped case carries its own verification data, so you can re-check the numbers yourself instead of trusting this page.
 - When a check fails, the failure is kept and published with its numbers, and a rule written in advance decides what ships instead. Example: the two end diameters of the 3D teaser ship full 3D values because the shortcut method missed the pre-set limit — the miss and the replacement are both in the record.
