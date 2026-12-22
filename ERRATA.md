@@ -25,4 +25,15 @@ The corrections come from an independent re-audit on 2026-12-22, in which the sh
    - F19 Φ ↓ and F25 Φ ↓ (raw Φ): 175/320 and 206/320 violations, all section-length coupling. The ψ and fRsi claims for both families hold.
    - F13, ψ ↑ with slab height: 79/320 violations, all inside the λ_sub = 2.30 sub-population where |ψ| ≤ 1.5e-11; at λ_sub = 0.56 the claim holds (0/160).
 
-The packaged documents will carry these corrections from the next package revision. The dataset files themselves are unchanged.
+The dataset files themselves are unchanged.
+
+## Update (2026-12-22): corrections incorporated into the packages
+
+The packaged documents now carry these corrections: `reports/GENERATION.md` §8 contains the erratum and the note on the verification record, and `reports/DESIGN.md` carries the errata section §4.1-E. The dataset files are unchanged — a full-entry SHA-256 comparison against the previous packages shows that only the document and manifest files differ. The reissued packages (the version remains 3.3.2; this is a document correction only) are:
+
+| Package | Bytes | SHA-256 |
+|---|---:|---|
+| 1,000 cases | 115,303,177 | `7ab70c196cafde6dba5632ea5d6f0af49bae6bf3548d3f4b88c5742682105fb9` |
+| 5,000 cases | 632,206,739 | `f76904d3091b91c5fce23eba0fc4dd1e64a60ac977d707a6ec12bc148b13f423` |
+| 10,000 cases | 1,269,629,332 | `3a528f8bb34bbf3e128bb72e947216e29abd5cb551dfc50be2469cd49677324e` |
+| Free teaser (50 cases) | 5,087,150 | `c5c42b45fc032ba0fe76fa7fae16ef178796a6155f482cdc5b269a9ca77ab9c2` |
