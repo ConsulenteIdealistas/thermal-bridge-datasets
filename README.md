@@ -62,6 +62,8 @@ The full 2D dataset covers 25 families (groups of related wall details) and up t
 - 5,000 cases: https://consulenteidealistas.gumroad.com/l/thermal-bridge-2d-dataset-5000
 - 10,000 cases: https://consulenteidealistas.gumroad.com/l/thermal-bridge-2d-dataset-10000
 
+**Errata (2026-12-22):** corrections to the direction claims in the packaged documents (`GENERATION.md` §8 and the `DESIGN.md` claim tables) are collected in [ERRATA.md](ERRATA.md). The data values are unaffected.
+
 **Buying for work — can you expense this and get an invoice?** Yes. After purchase, open your Gumroad receipt and click "Generate" to download a PDF invoice with your company name, address, and a PO or reference number. Gumroad is the merchant of record and handles sales tax / VAT: EU business buyers can enter a VAT ID at checkout to be charged no VAT, or add it when generating the invoice to have the VAT refunded.
 
 ### 3D — in preparation
