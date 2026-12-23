@@ -29,6 +29,7 @@ Fifty 2D cases with ψ values, fRsi values (a number that tells you whether a su
 
 - Figshare (canonical record, DOI): https://doi.org/10.6084/m9.figshare.35444242
 - Kaggle: https://www.kaggle.com/datasets/idealistasconsulente/thermal-bridge-simulation-dataset-50-case-teaser
+- Hugging Face: https://huggingface.co/datasets/ConsulenteIdealistas/thermal-bridge-2d-teaser
 - Gumroad (free, $0+): https://consulenteidealistas.gumroad.com/l/thermal-bridge-2d-dataset-free-teaser
 
 ![Temperature map of a ground-floor foundation junction, the most severe thermal bridge among the 50 free 2D teaser cases](figures/2d_tempfield_case-V250.png)
@@ -41,6 +42,7 @@ Five 3D cases of a single stainless-steel anchor (λ = 17 W/(m·K), the number t
 
 - Figshare (canonical record, DOI): https://doi.org/10.6084/m9.figshare.35445196
 - Kaggle: https://www.kaggle.com/datasets/idealistasconsulente/thermal-bridge-simulation-dataset-3d-teaser
+- Hugging Face: https://huggingface.co/datasets/ConsulenteIdealistas/thermal-bridge-3d-teaser
 
 ![Chart of point thermal transmittance chi against anchor diameter for five verified stainless-anchor cases](figures/chi_vs_d_en.png)
 
