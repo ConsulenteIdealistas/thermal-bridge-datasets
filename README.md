@@ -21,7 +21,9 @@ The data is computed with the author's own solver: a finite-volume code (a metho
 
 ## Free samples
 
-Start here. Both teasers are free and carry the same licence as the full data (CC BY 4.0, see below).
+Start here. Both teasers are free (CC BY 4.0). The paid 2D
+editions are licensed under the ThermalBridge Paid Dataset
+Licence v1.0 (see below).
 
 ### 2D teaser — 50 cases
 
@@ -52,7 +54,10 @@ Five 3D cases of a single stainless-steel anchor (λ = 17 W/(m·K), the number t
 
 ### 2D — on sale now
 
-The full 2D dataset covers 25 families (groups of related wall details) and up to 10,000 cases. Every case ships with its ψ value, its fRsi value, its temperature field, and its own verification record. The three sizes differ **only** in how many cases and families you get. The data in each case, and the licence, are the same in every size.
+The full 2D dataset covers 25 families (groups of related wall details) and up to 10,000 cases. Every case ships with its ψ value, its fRsi value, its temperature field, and its own verification record. The data in each case is the same in every size; the sizes
+differ in how many cases and families you get. The free teasers
+are CC BY 4.0; the paid editions carry the paid dataset licence
+described below.
 
 | Size | Cases | Families | Price |
 |---|---|---|---|
@@ -96,15 +101,60 @@ Author: Consulente Idealistas
 
 ## Licence
 
-The datasets (the free teasers and the paid 2D editions alike) are licensed under **CC BY 4.0** — the Creative Commons Attribution 4.0 International License. In plain words, following the dataset's own permission statement:
+The free teasers are licensed under **CC BY 4.0** — the
+Creative Commons Attribution 4.0 International License.
 
-- Commercial use is expressly permitted.
-- Use for training AI and machine-learning models is expressly permitted.
-- A model trained on this dataset, including its weights, may be distributed or sold. The trained model itself does not have to carry this dataset's licence.
-- The dataset may be used as a benchmark or ground truth for other software or models, and the comparison results may be published.
-- Figures, predictions, and other outputs derived from the dataset may be published in academic and commercial materials.
+The paid 2D editions are licensed under the **ThermalBridge
+Paid Dataset Licence v1.0**. In plain words, following the
+dataset's own permission statement:
 
-The one condition is **attribution**: give the handle **ConsulenteIdealistas**, the dataset name, and a link to the dataset DOI. Unattributed commercial use is a licence violation. The dataset name and the ConsulenteIdealistas handle themselves are not licensed — use them only for the factual attribution above, and not in any way that implies official status or endorsement. Finished figures rendered by the author (such as the official teaser temperature-field plots) are marketing assets and are all rights reserved; this does not restrict figures you render yourself from the data. The solver code is MIT-licensed. The full, binding wording is the `PERMISSION_STATEMENT.txt` inside each package.
+"This dataset (paid editions) is licensed under the
+ThermalBridge Paid Dataset Licence v1.0. Commercial use and
+AI/ML training are permitted, and trained models may be
+distributed and sold — except artefacts designed to, or capable
+of, outputting the original cases in substantial form, which
+are treated as the dataset itself. The dataset itself may not
+be sold, redistributed or otherwise passed on, except sharing
+within the licensee's own organisation (including affiliates)
+and provision to its contractors and service providers under
+this licence. Small excerpts for reproducibility are
+permitted under §2.7 of the licence.
+Attribution: ConsulenteIdealistas + dataset name + DOI link.
+Code in this package is licensed under the MIT License,
+except the paid case-definition / parameter files listed in
+the package LICENCE_MAP.md, which are part of the dataset
+under this licence."
+
+So, under both licences: commercial use is expressly
+permitted; use for training AI and machine-learning models is
+expressly permitted; a model trained on this dataset,
+including its weights, may be distributed or sold, and the
+trained model itself does not have to carry this dataset's
+licence; the dataset may be used as a benchmark or ground
+truth for other software or models, and the comparison results
+may be published; figures, predictions, and other outputs
+derived from the dataset may be published in academic and
+commercial materials. What the paid licence adds is one
+restriction: the dataset itself — the case data as a
+collection — may not be sold, redistributed or passed on
+outside the licensee's own organisation and its contractors
+and service providers.
+
+The one condition common to both is **attribution**: give the
+handle **ConsulenteIdealistas**, the dataset name, and a link
+to the dataset DOI. Unattributed commercial use is a licence
+violation. The dataset name and the ConsulenteIdealistas
+handle themselves are not licensed — use them only for the
+factual attribution above, and not in any way that implies
+official status or endorsement. Finished figures rendered by
+the author (such as the official teaser temperature-field
+plots) are marketing assets and are all rights reserved; this
+does not restrict figures you render yourself from the data.
+The solver code is MIT-licensed, except the paid
+case-definition / parameter files listed in each paid
+package's `LICENCE_MAP.md`. The full, binding wording is the
+`PAID_LICENCE.md` inside each paid package (for the teasers,
+the `PERMISSION_STATEMENT.txt` inside the package).
 
 ## Make it yourself?
 

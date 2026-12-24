@@ -51,3 +51,47 @@ This addendum applies to the same dataset and version as the errata above (Therm
 3. **Already disclosed — no new finding.** Two items from the same audit were already disclosed in the packaged documents and are recorded here only so that the audit's outcome can be read in one place: the F13 sub-population at λ_sub = 2.30 (200 cases in the full edition), in which the feature is λ-invisible and ψ ≈ 0 (dataset card ledger entry L-07; `GENERATION.md` §7; `DESIGN.md` §4.1-E item 5), and the near-invariance of F18's extent axis (`GENERATION.md` §6).
 
 The packaged documents will carry the classification in items 1 and 2 from the next package revision. The dataset files themselves are unchanged.
+
+---
+
+# Errata — Thermal-Bridge Simulation Dataset (2D): licence change for the paid editions
+
+Date: 2026-12-23
+Author: ConsulenteIdealistas
+
+Applies to: the paid 2D editions of the dataset (1,000 / 5,000 /
+10,000 cases), from version 3.4 onward. The free teasers are not
+affected.
+
+## Change
+
+Until version 3.3.2, the paid 2D editions were distributed
+under CC BY 4.0, the same licence as the free teasers. From
+version 3.4, the paid editions are licensed under the
+**ThermalBridge Paid Dataset Licence v1.0** (the full text is
+`PAID_LICENCE.md` inside each paid package). The free teasers
+remain CC BY 4.0.
+
+What does not change for buyers: commercial use and AI/ML
+training remain permitted; trained models, including their
+weights, may be distributed and sold; benchmark and validation
+use with published comparison results remains permitted;
+derived figures and outputs may be published; the attribution
+condition (ConsulenteIdealistas + dataset name + DOI link) is
+unchanged; the solver code remains MIT, except the paid
+case-definition / parameter files listed in each package's
+`LICENCE_MAP.md`, which are part of the dataset.
+
+What changes: the dataset itself — the case data as a
+collection — may not be sold, redistributed or otherwise
+passed on, except sharing within the licensee's own
+organisation (including affiliates) and provision to its
+contractors and service providers under the licence. Artefacts
+designed to, or capable of, outputting the original cases in
+substantial form are treated as the dataset itself. Small
+excerpts for reproducibility are permitted under §2.7 of the
+licence.
+
+The change takes effect with the v3.4 packages, which are the
+first packages distributed under the new licence; it does not
+alter the terms of any copy already delivered.
